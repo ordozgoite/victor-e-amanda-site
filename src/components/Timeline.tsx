@@ -9,10 +9,10 @@ export default function Timeline() {
           Nossa Jornada 💖
         </h2>
 
-        <div className="relative border-l-2 border-pink-200">
+        <div className="relative ml-6 border-l-2 border-pink-200">
           {memories.map((memory, index) => (
-            <div key={index} className="mb-10 ml-6 relative">
-              <div className="absolute -left-3 w-6 h-6 bg-pink-500 rounded-full border-2 border-white"></div>
+            <div key={index} className="relative pl-8 mb-10">
+              <span className="absolute left-0 top-2 -translate-x-1/2 w-4 h-4 bg-pink-500 rounded-full border-4 border-white shadow-sm" />
 
               <time className="block text-sm text-gray-500 mb-1">
                 {memory.date}
@@ -23,7 +23,7 @@ export default function Timeline() {
               <p className="text-gray-600 mb-2">{memory.description}</p>
 
               {memory.image && (
-                <div className="relative w-full max-w-md mt-2">
+                <div className="relative w-full max-w-md mt-3">
                   <Image
                     src={memory.image}
                     alt={memory.title}
