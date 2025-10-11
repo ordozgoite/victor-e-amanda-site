@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { memories } from "@/data/memories";
 
 export default function Timeline() {
@@ -10,7 +11,7 @@ export default function Timeline() {
 
         <div className="relative border-l-2 border-pink-200">
           {memories.map((memory, index) => (
-            <div key={index} className="mb-10 ml-6">
+            <div key={index} className="mb-10 ml-6 relative">
               <div className="absolute -left-3 w-6 h-6 bg-pink-500 rounded-full border-2 border-white"></div>
 
               <time className="block text-sm text-gray-500 mb-1">
@@ -22,11 +23,16 @@ export default function Timeline() {
               <p className="text-gray-600 mb-2">{memory.description}</p>
 
               {memory.image && (
-                <img
-                  src={memory.image}
-                  alt={memory.title}
-                  className="w-full max-w-md rounded-lg shadow-md mt-2"
-                />
+                <div className="relative w-full max-w-md mt-2">
+                  <Image
+                    src={memory.image}
+                    alt={memory.title}
+                    width={600}
+                    height={400}
+                    className="rounded-lg shadow-md object-cover"
+                    loading="lazy"
+                  />
+                </div>
               )}
             </div>
           ))}

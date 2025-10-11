@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Image from "next/image";
 
 export default function Hero() {
   const relationshipStartDate = new Date("2024-10-12T00:00:00");
@@ -30,9 +31,12 @@ export default function Hero() {
 
   return (
     <section className="min-h-screen flex flex-col items-center justify-center text-center px-4 bg-gradient-to-b from-pink-50 to-white">
-      <img
+      <Image
         src="/memories/hero-photo.jpg"
         alt="Victor e Amanda"
+        width={256}
+        height={256}
+        priority
         className="w-56 h-56 md:w-64 md:h-64 rounded-full shadow-lg object-cover mb-6"
       />
 
