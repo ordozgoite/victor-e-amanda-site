@@ -16,16 +16,30 @@ export default function Hero() {
     const timer = setInterval(() => {
       const now = new Date();
       const diff = now.getTime() - relationshipStartDate.getTime();
-
-      const years = Math.floor(diff / (1000 * 60 * 60 * 24 * 365.25));
-      const days = Math.floor(diff / (1000 * 60 * 60 * 24)) % 365;
-      const hours = Math.floor(diff / (1000 * 60 * 60)) % 24;
-      const minutes = Math.floor(diff / (1000 * 60)) % 60;
-      const seconds = Math.floor(diff / 1000) % 60;
-
+  
+      const totalSeconds = Math.floor(diff / 1000);
+  
+      const start = new Date(relationshipStartDate);
+      let years = now.getFullYear() - start.getFullYear();
+  
+      const anniversaryThisYear = new Date(start);
+      anniversaryThisYear.setFullYear(now.getFullYear());
+      if (now < anniversaryThisYear) {
+        years--;
+      }
+  
+      const lastAnniversary = new Date(start);
+      lastAnniversary.setFullYear(start.getFullYear() + years);
+      const diffSinceLastAnniversary = now.getTime() - lastAnniversary.getTime();
+  
+      const days = Math.floor(diffSinceLastAnniversary / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diffSinceLastAnniversary / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diffSinceLastAnniversary / (1000 * 60)) % 60);
+      const seconds = Math.floor((diffSinceLastAnniversary / 1000) % 60);
+  
       setElapsed({ years, days, hours, minutes, seconds });
     }, 1000);
-
+  
     return () => clearInterval(timer);
   }, []);
 

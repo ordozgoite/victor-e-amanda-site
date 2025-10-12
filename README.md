@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💖 Victor & Amanda — Nossa História de Amor
 
-## Getting Started
+Um site especial criado para celebrar **um ano de amor**, feito com Next.js, TypeScript e Tailwind CSS.  
+Desenvolvido com carinho por [Victor Rafael Ordozgoite](https://github.com/ordozgoite) como uma surpresa para sua namorada **Amanda**. 💐
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🌸 Sobre o Projeto
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Este projeto nasceu com o objetivo de guardar, em uma página única e interativa, as lembranças mais marcantes do relacionamento de Victor e Amanda.  
+A ideia é que essa história permaneça **eternamente online**, como um diário visual e emocional.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+✨ **Funcionalidades principais:**
+- 🕰️ **Linha do tempo** mostrando os momentos mais especiais, com fotos e descrições;
+- ❤️ **Contador ao vivo** mostrando há quanto tempo estão juntos (em anos, dias, horas, minutos e segundos);
+- 💌 **Página responsiva e otimizada** para todos os dispositivos;
+- 🌈 **Design leve e romântico**, com gradientes suaves e animações sutis.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧑‍💻 Tecnologias Utilizadas
 
-To learn more about Next.js, take a look at the following resources:
+| Tecnologia | Descrição |
+|-------------|------------|
+| [Next.js 15](https://nextjs.org/) | Framework React moderno, usado para o front-end e build otimizado. |
+| [TypeScript](https://www.typescriptlang.org/) | Tipagem estática e segurança de código. |
+| [Tailwind CSS](https://tailwindcss.com/) | Estilização rápida e responsiva com classes utilitárias. |
+| [Vercel](https://vercel.com/) | Hospedagem gratuita e deploy automático. |
+| [Next/Image](https://nextjs.org/docs/pages/api-reference/components/image) | Otimização de imagens automática. |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Deploy
 
-## Deploy on Vercel
+O site está hospedado na Vercel e pode ser acessado em:  
+👉 [https://victor-e-amanda-site.vercel.app](https://victor-e-amanda-site.vercel.app)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Como Rodar Localmente
+
+1. Clone o repositório:
+   ```bash
+   git clone git@github.com:ordozgoite/victor-e-amanda-site.git
