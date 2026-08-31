@@ -71,5 +71,69 @@ export const memories: Memory[] = [
       "Muito obrigado por ser minha fã número um. Você é incrível! ❤️",
     image: "/memories/camisa-victor.jpg",
   },
+  {
+    date: "02 de novembro de 2025",
+    title: "Quando trocamos de celular 📱",
+    description:
+      "Fiquei muito feliz em comprar um iPhone novo pra mim e poder atualizar o seu antigo.",
+    image: "/memories/troca-de-celular.jpg",
+    milestone: "❤️ 1 ano de namoro",
+  },
+  {
+    date: "09 de novembro de 2025",
+    title: "Passeio do Índio 🏹",
+    description:
+      "Quando fizemos aquele passeio amazônico junto com a sua família.",
+    image: "/memories/passeio-do-indio.jpg",
+  },
+  {
+    date: "27 de dezembro de 2025",
+    title: "Passeio de Montanha-Russa 🎢",
+    description:
+      "Quando fomos àquela montanha-russa suspeita da Ponta Negra junto com a sua tia. Ela chorou de medo kkkk",
+    image: "/memories/montanha-russa.jpg",
+  },
+  {
+    date: "01 de fevereiro de 2026",
+    title: "Promoção para professora 🍰",
+    description:
+      "Quando comemoramos a sua promoção para professora do integral com um bolo muito gostoso!",
+    image: "/memories/promocao-professora.jpg",
+  },
+  {
+    date: "06 de março de 2026",
+    title: "Amanda faz 28 🎂",
+    description:
+      "Pela segunda vez estive presente no seu aniversário, dessa vez, vi você completando 28 anos e pude comemorar ao seu lado.",
+    image: "/memories/amanda-28-anos.jpg",
+  },
+  {
+    date: "12 de abril de 2026",
+    title: "Meu aniversário do Tetris 🎮",
+    description:
+      "Você organizou o melhor aniversário da minha vida, com decoração do Tetris, com direito a banderinha em russo, comida gostosa e muitos jogos.",
+    image: "/memories/aniversario-tetris.jpg",
+  },
+  {
+    date: "26 de maio de 2026",
+    title: "1000 dias de ofensiva 🔥",
+    description:
+      "Você fez questão de comemorar meus 1000 dias de ofensiva no Duolingo com um bolo lindo e até um bingo, cercados de convidados especiais. Mesmo em plena semana, foi uma noite inesquecível.",
+    image: "/memories/1000-dias-duolingo.jpg",
+  },
+  {
+    date: "20 de junho de 2026",
+    title: "Servindo na Igreja ⛪",
+    description:
+      "Quando você me chamou para servir no grupo de acolhida da sua Igreja. Esse dia foi tão marcante que até faltou luz durante a missa e tivemos que arrumar os papéis no escuro depois.",
+    image: "/memories/servindo-na-igreja.jpg",
+  },
+  {
+    date: "05 de julho de 2026",
+    title: "Nossa primeira Copa do Mundo juntos 🇧🇷",
+    description:
+      "Nesse dia, o Brasil foi eliminado pela Noruega, mas aproveitamos bastante essa Copa. Você até me deu uma camisa do Brasil original!",
+    image: "/memories/copa-do-mundo.jpg",
+  },
 ];
 

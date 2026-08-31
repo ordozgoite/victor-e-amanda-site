@@ -3,5 +3,6 @@ export type Memory = {
   title: string;
   description: string;
   image?: string;
+  milestone?: string;
 };
 
